@@ -14,8 +14,8 @@ Cette librairie contient les classes utiles pour gérer l'internationalisation.
 
 ## Mise en place
 
-* [[Intégration|codjo-i18n - Intégration]] dans un projet
-* [[Utilisation|codjo-i18n - Utilisation]]
+* Intégration dans un projet
+* Utilisation
 
 ## Utilisation avancée
 
